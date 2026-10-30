@@ -14,6 +14,12 @@
         ]
     },
 
+    "32.68": {
+        "versionCode": 2458,
+        "changelog": ["Playback error fixes", "Auto-translated subtitles fix"],
+        "changelog_ru": ["Исправление ошибок воспроизведения", "Исправлен автоматический перевод субтитров"],
+        "changelog_uk": ["Виправлення помилок відтворення", "Виправлення автоматично перекладених субтитрів"]
+    },
     "32.56": {
         "versionCode": 2446,
         "changelog": ["Restored Not interested and Don't recommend channel context menu items", "Fixed Hide shorts in the News section (this option should be rechecked to apply)", "Fixes rare playback stutters caused by background sync", "Increased thumbnail resolution"],
