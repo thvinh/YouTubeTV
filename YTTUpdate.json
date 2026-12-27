@@ -14,6 +14,36 @@
         ]
     },
 
+    "32.99": {
+        "versionCode": 2489,
+        "changelog": ["Casting: fix pairing code generation", "Misc fixes"],
+        "changelog_ru": ["Трансляция: исправление генерации кода", "Прочие исправления"],
+        "changelog_uk": ["Трансляція: виправлення генерації коду", "Інші виправлення"]
+    },
+    "32.97": {
+        "versionCode": 2487,
+        "changelog": ["Improved video start-up time", "Playback error fixes", "Misc fixes"],
+        "changelog_ru": ["Улучшение времени запуска видео", "Исправление ошибок воспроизведения", "Прочие исправления"],
+        "changelog_uk": ["Покращення часу запуску відео", "Виправлення помилок відтворення", "Інші виправлення"]
+    },
+    "32.80": {
+        "versionCode": 2470,
+        "changelog": ["Fix code generation for casting from phone", "Added option to quickly skip chapters to Settings/General/Mapping/Next chapter with UP button", "Minor playback fixes"],
+        "changelog_ru": ["Исправление генерации кода для трансляции с телефона", "Добавлена опция быстрого пропуска глав кнопкой Вверх (Настройки/Общие/Привязки/Следующая глава кнопкой Вверх)", "Небольшие исправления воспроизведения"],
+        "changelog_uk": ["Виправлення генерації коду для трансляції з телефона", "Додано опцію швидкого пропуску розділів кнопкою Вгору (Налаштування/Загальні/Прив’язки/Наступний розділ кнопкою Вгору)", "Невеликі виправлення відтворення"]
+    },
+    "32.71": {
+        "versionCode": 2461,
+        "changelog": ["Hotfix: fixed live streams not working after the previous release"],
+        "changelog_ru": ["Хотфикс: исправлена работа прямых трансляций после предыдущего релиза"],
+        "changelog_uk": ["Хотфікс: виправлено роботу прямих трансляцій після попереднього релізу"]
+    },
+    "32.70": {
+        "versionCode": 2460,
+        "changelog": ["Added alternative SABR streams, intended for those who experience problems with regular streams: Settings/Player/Dev. options/SABR streams (experimental, some streams may lag)", "Added an option to cast from your phone without entering a TV code. Settings/Remote control/Show in YouTube cast list (DIAL) (experimental, not tested yet)", "Added an option to disable automatic skip to live stream position when behind: Player/Misc/Keep up with live; previously it was enabled by default and was causing lag on some devices", "All network-related options (DNS, engine, etc.) now grouped under Settings/General/Network"],
+        "changelog_ru": ["Добавлены альтернативные потоки SABR для тех, у кого возникают проблемы с обычными потоками: Настройки/Плеер/Параметры разработчика/Потоки SABR (экспериментально, некоторые потоки могут тормозить)", "Добавлена возможность транслировать с телефона без ввода кода телевизора: Настройки/Пульт дистанционного управления/Показывать в списке трансляций YouTube (DIAL) (экспериментально, пока не протестировано)", "Добавлена опция отключения автоматического перехода к текущей позиции прямой трансляции при отставании: Плеер/Разное/Не отставать от прямого эфира. Ранее она была включена по умолчанию и вызывала лаги на некоторых устройствах"],
+        "changelog_uk": ["Додано альтернативні потоки SABR для тих, у кого виникають проблеми зі звичайними потоками: Налаштування/Плеєр/Параметри розробника/Потоки SABR (експериментально, деякі потоки можуть гальмувати)", "Додано можливість транслювати з телефона без введення коду телевізора: Налаштування/Дистанційне керування/Показувати в списку трансляцій YouTube (DIAL) (експериментально, поки не протестовано)", "Додано опцію вимкнення автоматичного переходу до поточної позиції прямої трансляції при відставанні: Плеєр/Різне/Не відставати від прямого ефіру. Раніше вона була ввімкнена за замовчуванням і спричиняла лаги на деяких пристроях"]
+    },
     "32.68": {
         "versionCode": 2458,
         "changelog": ["Playback error fixes", "Auto-translated subtitles fix"],
